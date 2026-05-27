@@ -1,0 +1,13 @@
+{
+  "name": "cafe-havana-app",
+  "version": "1.0.0",
+  "description": "Cafe Havana Furnished Apartments - Guest Check-In System",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "start": "concurrently -n \"SERVER,CLIENT\" -c \"yellow,cyan\" \"npm --prefix server start\" \"npm --prefix client start\"",
+    "build": "npm --prefix client run build"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

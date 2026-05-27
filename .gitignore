@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Database (persisted locally only — Railway will use its own volume)
+server/data/
+
+# Build output
+client/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
